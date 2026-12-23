@@ -1,6 +1,6 @@
-# zaja osu! skins
+# osu skins
 
-the skins zaja uses, ranked by how much they get played.
+skins i use, based on how much i play w them.
 click a download, then open the `.osk` and osu! imports it.
 
 ## 1. Rafis 2018 HDDT (John edit, yellow cursor)
